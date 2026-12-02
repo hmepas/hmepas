@@ -2,7 +2,7 @@
 
 **CTO / Head of Development · 25 years in IT · 10+ years leading tech teams**
 
-Engineering leader who has been on every side of the table: the entire IT department of an ISP, a one-man web studio, 10 years of BigTech at Yandex, and the CTO seat in a non-tech industry. I build teams, ship products, and measure engineering work in business metrics.
+Engineering leader who has been on every side of the table: the entire IT department of an ISP, a one-man web studio, 10+ years of BigTech at Yandex, and the CTO seat in a non-tech industry. I build teams, ship products, and measure engineering work in business metrics.
 
 ---
 
@@ -10,7 +10,7 @@ Engineering leader who has been on every side of the table: the entire IT depart
 
 - **Head of Engineering — Wildberries Bank** (international fintech, Belarus) — built a ~40-person org from scratch, zero to 100% production rollout in 8 months
 - **CTO, Commercial Division — SAMOLET Group** (proptech, one of Russia's largest developers) — +46% organic traffic YoY, 3s LCP, 99.9% uptime, 170+ engineers, 1B+ RUB budget
-- **10 years — Yandex** — highload (1k+ RPS), peta-scale data, AdTech (CPC/CPM billing)
+- **10+ years — Yandex** — highload (1k+ RPS), peta-scale data, AdTech (CPC/CPM billing)
 - **Founder — iT Clever** (one-man web studio) — full cycle: cold outreach → negotiation → development → delivery → ongoing support. 100% of clients through direct sales
 - **Sole System Administrator — Yauza Telecom** (ISP) — the entire IT function of a company on one person: servers in a pigeon-infested attic, 3 a.m. outages, subscribers on the phone, installer crews to coordinate. No backup, no excuses
 
